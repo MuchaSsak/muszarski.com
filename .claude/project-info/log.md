@@ -140,3 +140,4 @@
 - 2026-11-23: dev hub adds Tanie loty (Polish-only last-minute flight search); Denominations Compass thumbnail fixed in its own repo (frame-ancestors allows dev.muszarski.com instead of X-Frame-Options SAMEORIGIN).
 - 2026-11-26: home showcase drops the Clockful chapter (owner); footer easter egg: 2 s hover/focus on All projects shows a pink "Or secrets..?" link to dev.muszarski.com.
 - 2026-12-05: dev hub adds Project Starogard (gta.), NOWA GRA AAA (aaa.) and Philosophy Compass (philosophy., coming soon); ★ recommended on Denominations + Philosophy Compass, listed first.
+- 2026-12-05: footer "Or secrets..?" shows instantly on All projects hover (was 2 s), lingers 2 s after leave before fading, a bit more space above it.

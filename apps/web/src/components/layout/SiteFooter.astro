@@ -292,30 +292,26 @@ const columns = [
   .f-more:is(:hover, :focus-visible) :global(.nudge) {
     transform: translateX(4px);
   }
-  /* Hidden (and out of the tab order) until the pointer rests on the item for 2 s; focus shows it at once. */
+  /* Hidden (and out of the tab order) until the item is hovered or focused, then shown at once; on leave it stays
+     visible and clickable for 2 s before fading, so the pointer can reach it. */
   .f-more-li {
     display: grid;
     justify-items: start;
   }
   ul :global(a.f-secret) {
     min-height: 0;
+    margin-top: 0.35rem;
     color: var(--accent);
     font-weight: 700;
     visibility: hidden;
     opacity: 0;
     transform: translateY(-4px);
     transition:
-      opacity 0.3s var(--ease-out),
-      transform 0.3s var(--ease-out),
-      visibility 0s 0.3s;
+      opacity 0.3s var(--ease-out) 2s,
+      transform 0.3s var(--ease-out) 2s,
+      visibility 0s 2.3s;
   }
-  .f-more-li:hover :global(a.f-secret) {
-    visibility: visible;
-    opacity: 1;
-    transform: none;
-    transition-delay: 2s;
-  }
-  .f-more-li:focus-within :global(a.f-secret) {
+  .f-more-li:is(:hover, :focus-within) :global(a.f-secret) {
     visibility: visible;
     opacity: 1;
     transform: none;
