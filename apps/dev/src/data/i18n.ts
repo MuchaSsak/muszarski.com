@@ -20,6 +20,8 @@ export const STRINGS = {
     name: "Mateusz Muszarski",
     description: "Miscellaneous things by Mateusz Muszarski.",
     preview: "preview",
+    soon: "Coming soon",
+    recommended: "Recommended",
   },
   pl: {
     heading: "Projekty poboczne",
@@ -27,6 +29,8 @@ export const STRINGS = {
     name: "Mateusza Muszarskiego",
     description: "Różne rzeczy od Mateusza Muszarskiego.",
     preview: "podgląd",
+    soon: "Wkrótce",
+    recommended: "Polecane",
   },
   es: {
     heading: "Proyectos personales",
@@ -34,5 +38,7 @@ export const STRINGS = {
     name: "Mateusz Muszarski",
     description: "Cosas variadas de Mateusz Muszarski.",
     preview: "vista previa",
+    soon: "Próximamente",
+    recommended: "Recomendado",
   },
 } satisfies Record<Lang, Record<string, string>>;

@@ -109,6 +109,13 @@ const langs = SWITCHER.map((code) => ({ code, label: LANG_NAMES[code], href: hub
       <ul class="grid" role="list">
         {projects.map((p) => (
           <li>
+            {p.soon ? (
+              <div class="card soon">
+                <div class="thumb"><span class="soon-label">{t.soon}</span></div>
+                <h2>{p.name[lang]} {p.recommended && <span class="star" title={t.recommended}><span aria-hidden="true">★</span><span class="sr">{t.recommended}</span></span>}</h2>
+                <p>{p.description[lang]}</p>
+              </div>
+            ) : (
             <a class="card" href={projectUrl(p, lang)}>
               <div class="thumb">
                 <iframe
@@ -121,12 +128,13 @@ const langs = SWITCHER.map((code) => ({ code, label: LANG_NAMES[code], href: hub
                   referrerpolicy="no-referrer"
                 />
               </div>
-              <h2>{p.name[lang]}</h2>
+              <h2>{p.name[lang]} {p.recommended && <span class="star" title={t.recommended}><span aria-hidden="true">★</span><span class="sr">{t.recommended}</span></span>}</h2>
               <p>{p.description[lang]}</p>
               <span class="go" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" /></svg>
               </span>
             </a>
+            )}
           </li>
         ))}
       </ul>
@@ -266,6 +274,25 @@ const langs = SWITCHER.map((code) => ({ code, label: LANG_NAMES[code], href: hub
     aspect-ratio: 16 / 10;
     overflow: hidden;
     background: var(--navy);
+  }
+  .star {
+    color: #f5b301;
+    font-size: 0.8em;
+  }
+  .star .sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .soon-label {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-weight: 700;
   }
   .thumb iframe {
     position: absolute;
