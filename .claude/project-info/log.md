@@ -142,3 +142,4 @@
 - 2026-11-28: HackNation 2026 (Bydgoszcz, 21-22 Nov, 24 h for public administration; owner's certificate) added to the Hackathons credential: CV line + home card item, PDFs reprinted.
 - 2026-12-05: dev hub adds Project Starogard (gta.), NOWA GRA AAA (aaa.) and Philosophy Compass (philosophy., coming soon); ★ recommended on Denominations + Philosophy Compass, listed first.
 - 2026-12-05: footer "Or secrets..?" shows instantly on All projects hover (was 2 s), lingers 2 s after leave before fading, a bit more space above it.
+- 2026-12-05: Philosophy Compass live on the dev hub (card links + iframe thumbnail, /en and /pl like Denominations).

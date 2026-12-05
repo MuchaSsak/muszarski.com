@@ -31,7 +31,7 @@ const all: SideProject[] = [
       es: "Como la Brújula de denominaciones, pero de filosofía.",
     },
     url: "https://philosophy.muszarski.com/",
-    soon: true,
+    locales: ["en", "pl"],
     recommended: true,
   },
   {
